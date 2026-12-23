@@ -1,0 +1,23 @@
+{
+  "name": "k8s-infrastructure-presentation",
+  "version": "1.0.0",
+  "description": "Presentation de l'infrastructure K3s Haute Disponibilite",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "mermaid": "^10.9.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^6.4.6"
+  },
+  "overrides": {
+    "katex": "^0.18.2"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 8080",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 8080"
+  }
+}
